@@ -1,12 +1,8 @@
-/**
- * For more details on how to configure Wrangler, refer to:
- * https://developers.cloudflare.com/workers/wrangler/configuration/
- */
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "payload-screenshot",
   "main": "./src/index.ts",
-  "compatibility_date": "2026-10-24",
+  "compatibility_date": "2026-11-29",
   "compatibility_flags": ["global_fetch_strictly_public", "nodejs_compat", "new_module_registry"],
   "previews": {
     "browser": {
