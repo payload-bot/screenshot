@@ -10,14 +10,14 @@
   },
   "dependencies": {
     "@hono/standard-validator": "^0.4.1",
-    "arktype": "^2.2.10",
-    "hono": "^4.13.23"
+    "arktype": "^3.0.10",
+    "hono": "^5.0.3"
   },
   "devDependencies": {
     "@cloudflare/puppeteer": "^2.0.1",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "typescript": "^7.0.2",
-    "wrangler": "^4.169.1"
+    "wrangler": "^4.173.1"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.29.0"
 }
